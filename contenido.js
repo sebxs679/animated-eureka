@@ -1,0 +1,213 @@
+// Completar solo con datos reales. Los textos vacíos conservan el espacio pendiente.
+// Medios: tipo image, video o link; archivo relativo o URL HTTPS; descripcion obligatoria.
+// autorizado debe ser true únicamente después de confirmar permiso de publicación.
+window.contenidoPortafolio = {
+  "textos": {
+    "grupo": "Grupo 504 · Equipo 504-02.",
+    "numero_equipo": "504-02",
+    "identidad_autoria": "El logo de Blue Launch fue creado por Sebastián Uriarte Ramos. El emblema acompaña la identidad azul y dorada del equipo y la presentación de Medusa IV.",
+    "colaboracion": "A lo largo del proyecto fuimos identificando en qué actividades se desenvolvía mejor cada integrante y repartimos el trabajo con base en esas fortalezas. Andrea contribuyó con las simulaciones para definir las dimensiones de las piezas; Dana se enfocó en el sistema de recuperación; Abril participó en el diseño de la ojiva y las aletas en SolidWorks; Antonella aportó en las pruebas experimentales; y Sebastián participó en el análisis de datos, los prototipos, las bitácoras y la elaboración del sitio. Esta distribución fue tomando forma conforme avanzaba el reto. Las responsabilidades se complementaron: los diseños y las simulaciones orientaron la preparación del prototipo, mientras que las pruebas y el registro de datos aportaron información para evaluar su funcionamiento. En los lanzamientos también hubo participación compartida: Antonella y Sebastián realizaron pruebas, y Abril registró datos y grabó contenido. Así, aprovechamos las habilidades de cada persona y reunimos las aportaciones individuales en un mismo proyecto.",
+    "ruta_1": "Formamos la identidad de Blue Launch. Sebastián creó el logo del equipo. A medida que avanzó el proyecto, identificamos las fortalezas de cada integrante y distribuimos las responsabilidades con base en ellas.",
+    "ruta_2": "Dana contribuyó al diseño y elaboración del sistema de recuperación. Antonella y Sebastián participaron en la experimentación con paracaídas para evaluar su funcionamiento. Los diseños, mediciones y fechas de estas pruebas están pendientes de incorporar.",
+    "ruta_3": "La experimentación del paracaídas sirve como antecedente para organizar esta etapa. La reseña disponible no especifica quién desarrolló el modelo físico del descenso; las ecuaciones, parámetros y responsables están pendientes de documentar.",
+    "ruta_4": "Andrea realizó simulaciones para determinar las dimensiones óptimas de las piezas del cohete. Esta aportación se ubica antes de la fabricación en la secuencia propuesta. La herramienta utilizada y los resultados aerodinámicos específicos, incluido Flow Simulation, están pendientes de confirmar.",
+    "ruta_5": "Antonella participó en ensayos con motores y en la evaluación de su funcionamiento. Sebastián realizó lanzamientos de prueba con motores y elaboró sus respectivas bitácoras. Falta incorporar la evidencia de la prueba estática y la curva experimental de empuje; las reseñas no permiten atribuir su medición a una persona concreta.",
+    "ruta_6": "Abril diseñó la ojiva y las aletas mediante SolidWorks. Sebastián contribuyó en la elaboración de prototipos de componentes del cohete, y Dana en el sistema de recuperación. Esta etapa reúne las contribuciones de diseño y construcción; las fotografías de fabricación y ensamble están pendientes.",
+    "ruta_7": "Sebastián contribuyó al análisis de datos y Andrea a las simulaciones de dimensiones. Todavía falta documentar las predicciones de vuelo obtenidas en MATLAB y RPL, sus parámetros y responsables. Las simulaciones de dimensiones no se presentan como evidencia de esas predicciones.",
+    "ruta_8": "Antonella participó en pruebas y lanzamientos, así como en la evaluación del funcionamiento. Sebastián realizó lanzamientos de prueba y sus bitácoras. Abril participó registrando datos y grabando contenido. Para comunicar el proceso, Sebastián elaboró la landing page y Abril aportó ideas para ella. Se incluyen fotografías anteriores y posteriores al lanzamiento, el video normal proporcionado y una fotografía del prototipo recuperado.",
+    "materiales": "",
+    "componentes_reales": "",
+    "metodo_paracaidas": "",
+    "metodo_motor": "",
+    "utilidad_solidworks": "",
+    "utilidad_matlab": "",
+    "utilidad_rpl": "",
+    "otras_herramientas": "",
+    "fases_observadas": "",
+    "parametros_modelo": "",
+    "misiones": "",
+    "gamma": "",
+    "resultado_mision": "Se realizó el lanzamiento y se recuperó el prototipo, de acuerdo con las evidencias proporcionadas por el equipo. La altura experimental y la evaluación detallada del desempeño están pendientes de incorporar.",
+    "estado_prototipo": "El equipo proporcionó una fotografía del prototipo recuperado sobre el césped. Se observan el fuselaje azul y las aletas blancas. La descripción detallada de daños, piezas separadas y condiciones del sistema de recuperación está pendiente de confirmar.",
+    "estado_final": "Lanzamiento realizado · Prototipo recuperado. Resultados y mediciones pendientes de documentar.",
+    "fuentes_resultados": "",
+    "comportamiento_vuelo": "",
+    "discrepancias": "",
+    "datos_no_obtenidos": "",
+    "transicion": "",
+    "dificultades": "",
+    "aprendizajes_areas": "",
+    "mejoras": "",
+    "reflexion_final": "",
+    "resumen_imrad": "",
+    "referencias": "",
+    "agradecimientos": "",
+    "autorizaciones": "",
+    "andrea_presentacion": "Estudiante de primer semestre de Ingeniería Industrial y de Sistemas en el Tecnológico de Monterrey, Campus Sinaloa, egresada del CETis 107.",
+    "andrea_contribucion": "Contribuyó en la realización de simulaciones para determinar las dimensiones óptimas de las piezas del cohete.",
+    "andrea_intereses": "Sus intereses académicos son la optimización y la logística deportiva.",
+    "andrea_aspiraciones": "Aspira a la dirección estratégica de organizaciones deportivas.",
+    "dana_presentacion": "Estudiante de primer semestre de Ingeniería Industrial y de Sistemas en el Tecnológico de Monterrey, Campus Sinaloa.",
+    "dana_contribucion": "Contribuyó en el diseño y elaboración del sistema de recuperación.",
+    "dana_intereses": "Sus intereses académicos incluyen la optimización de procesos en el área automotriz y la mejora continua.",
+    "dana_aspiraciones": "Aspira a ser una mujer en la industria automotriz que pueda inspirar a otras.",
+    "antonella_presentacion": "Egresada de Prepa Lobos y estudiante de primer semestre de Ingeniería Industrial y de Sistemas en el Tecnológico de Monterrey, Campus Sinaloa.",
+    "antonella_contribucion": "Participa principalmente en la realización de pruebas experimentales, incluyendo ensayos de paracaídas, motores y lanzamientos, así como en la evaluación de su funcionamiento.",
+    "antonella_intereses": "Sus intereses académicos se orientan hacia la optimización de procesos, la experimentación y el desarrollo de soluciones de ingeniería.",
+    "antonella_aspiraciones": "A futuro, busca especializarse en la optimización y mejora de sistemas y procesos, desarrollando competencias que le permitan participar en proyectos de innovación y solución de problemas mediante la aplicación de conocimientos científicos y tecnológicos.",
+    "sebastian_presentacion": "Estudiante de primer semestre de Ingeniería Industrial en el Tecnológico de Monterrey, Campus Sinaloa.",
+    "sebastian_contribucion": "Contribuyó en el análisis de datos, la experimentación con paracaídas, la elaboración de prototipos de componentes del cohete, la realización de lanzamientos de prueba con motores, la elaboración de sus respectivas bitácoras y la elaboración de la landing page del equipo.",
+    "sebastian_intereses": "Sus intereses académicos incluyen la optimización de procesos y la aplicación de la tecnología en la ingeniería.",
+    "sebastian_aspiraciones": "Aspira a desarrollarse profesionalmente en el sector industrial y contribuir a la mejora de procesos productivos.",
+    "abril_presentacion": "Estudiante de primer semestre de Ingeniería Física Industrial en el Tecnológico de Monterrey, Campus Sinaloa.",
+    "abril_contribucion": "Contribuyó en el diseño de la ojiva y las aletas mediante SolidWorks. Asimismo, aportó ideas para la landing page y participó en los lanzamientos experimentales registrando datos y grabando contenido, entre otras tareas.",
+    "abril_intereses": "Sus intereses académicos incluyen el diseño de sistemas de propulsión y la aeronáutica.",
+    "abril_aspiraciones": "Aspira a realizar aportaciones a la ingeniería de los sistemas aéreos en un futuro."
+  },
+  "medios": {
+    "equipo_grupal": {
+      "tipo": "image",
+      "archivo": "./assets/evidencias/antes-lanzamiento.jpg",
+      "descripcion": "Blue Launch · Equipo 504-02, antes del lanzamiento de Medusa IV.",
+      "autorizado": true
+    },
+    "diseno_rpl": {
+      "tipo": "image",
+      "archivo": "",
+      "descripcion": "",
+      "autorizado": false
+    },
+    "piezas_solidworks": {
+      "tipo": "image",
+      "archivo": "",
+      "descripcion": "",
+      "autorizado": false
+    },
+    "impresion_3d": {
+      "tipo": "image",
+      "archivo": "",
+      "descripcion": "",
+      "autorizado": false
+    },
+    "ensamble": {
+      "tipo": "image",
+      "archivo": "",
+      "descripcion": "",
+      "autorizado": false
+    },
+    "cohete_terminado": {
+      "tipo": "image",
+      "archivo": "",
+      "descripcion": "",
+      "autorizado": false
+    },
+    "prueba_paracaidas": {
+      "tipo": "image",
+      "archivo": "",
+      "descripcion": "",
+      "autorizado": false
+    },
+    "prueba_motor": {
+      "tipo": "image",
+      "archivo": "",
+      "descripcion": "",
+      "autorizado": false
+    },
+    "curva_empuje": {
+      "tipo": "image",
+      "archivo": "",
+      "descripcion": "",
+      "autorizado": false
+    },
+    "flow_simulation": {
+      "tipo": "image",
+      "archivo": "",
+      "descripcion": "",
+      "autorizado": false
+    },
+    "matlab": {
+      "tipo": "image",
+      "archivo": "",
+      "descripcion": "",
+      "autorizado": false
+    },
+    "analisis_rpl": {
+      "tipo": "image",
+      "archivo": "",
+      "descripcion": "",
+      "autorizado": false
+    },
+    "grafica_fuerzas": {
+      "tipo": "image",
+      "archivo": "",
+      "descripcion": "",
+      "autorizado": false
+    },
+    "grafica_aceleracion": {
+      "tipo": "image",
+      "archivo": "",
+      "descripcion": "",
+      "autorizado": false
+    },
+    "grafica_velocidad": {
+      "tipo": "image",
+      "archivo": "",
+      "descripcion": "",
+      "autorizado": false
+    },
+    "grafica_posicion": {
+      "tipo": "image",
+      "archivo": "",
+      "descripcion": "",
+      "autorizado": false
+    },
+    "lanzamientos_fotos": {
+      "tipo": "image",
+      "archivo": "",
+      "descripcion": "",
+      "autorizado": false
+    },
+    "foto_oficial_antes": {
+      "tipo": "image",
+      "archivo": "./assets/evidencias/antes-lanzamiento.jpg",
+      "descripcion": "Antes del lanzamiento · Equipo 504-02 junto a Medusa IV en la plataforma.",
+      "autorizado": true
+    },
+    "foto_oficial_despues": {
+      "tipo": "image",
+      "archivo": "./assets/evidencias/despues-lanzamiento.jpg",
+      "descripcion": "Después del lanzamiento · Fotografía grupal proporcionada por el equipo.",
+      "autorizado": true
+    },
+    "video_lento": {
+      "tipo": "video",
+      "archivo": "",
+      "descripcion": "",
+      "autorizado": false
+    },
+    "video_completo": {
+      "tipo": "video",
+      "archivo": "./assets/evidencias/vuelo-normal.mp4",
+      "descripcion": "Video del vuelo en velocidad normal proporcionado por el equipo · Duración del archivo: aproximadamente 33 segundos.",
+      "autorizado": true
+    },
+    "comparacion_alturas": {
+      "tipo": "image",
+      "archivo": "",
+      "descripcion": "",
+      "autorizado": false
+    },
+    "galeria": {
+      "tipo": "image",
+      "archivo": "",
+      "descripcion": "",
+      "autorizado": false
+    },
+    "prototipo_recuperado": {
+      "tipo": "image",
+      "archivo": "./assets/evidencias/prototipo-recuperado.jpg",
+      "descripcion": "Medusa IV después de la recuperación · Fotografía proporcionada por el equipo.",
+      "autorizado": true
+    }
+  }
+};
